@@ -33,6 +33,5 @@ else if(A[i]==0){
 
 }
 
-
 return 0;
 }
